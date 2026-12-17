@@ -658,7 +658,7 @@
   "categoria": "Taller mecánico",
   "lat": "41.9432945",
   "lng": "2.2570767",
-  "estado": "contactado",
+  "estado": "secuencia_terminada",
   "creado": "2026-11-18T16:32:20",
   "envios": [
    {
@@ -670,6 +670,11 @@
     "paso": 1,
     "fecha": "2026-11-23T10:04:15",
     "message_id": "<179542465368.19340.1366444935825101871@gmail.com>"
+   },
+   {
+    "paso": 2,
+    "fecha": "2026-12-17T15:54:58",
+    "message_id": "<179751929777.2180.17766527634009920272@gmail.com>"
    }
   ],
   "motivo": "no_https,anticuada",
