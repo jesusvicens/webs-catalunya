@@ -816,7 +816,7 @@
   "categoria": "Mecànic",
   "lat": "41.9516865",
   "lng": "2.2755206",
-  "estado": "contactado",
+  "estado": "secuencia_terminada",
   "creado": "2026-11-18T16:32:20",
   "envios": [
    {
@@ -828,6 +828,11 @@
     "paso": 1,
     "fecha": "2026-11-24T10:29:43",
     "message_id": "<179551258179.2257.14769794982908450184@gmail.com>"
+   },
+   {
+    "paso": 2,
+    "fecha": "2026-12-18T15:44:42",
+    "message_id": "<179760508123.2171.1977548279029671809@gmail.com>"
    }
   ],
   "motivo": "no_https",
