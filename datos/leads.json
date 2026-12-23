@@ -2725,7 +2725,7 @@
   "categoria": "Taller de chapa y pintura",
   "lat": "41.9448872",
   "lng": "2.2533727",
-  "estado": "contactado",
+  "estado": "secuencia_terminada",
   "creado": "2026-11-18T16:32:20",
   "envios": [
    {
@@ -2737,6 +2737,11 @@
     "paso": 1,
     "fecha": "2026-11-23T10:41:16",
     "message_id": "<179542687498.2431.2686948415130845132@gmail.com>"
+   },
+   {
+    "paso": 2,
+    "fecha": "2026-12-23T16:34:07",
+    "message_id": "<179804004708.2662.12533428067771758139@gmail.com>"
    }
   ],
   "motivo": "no_https,anticuada",
